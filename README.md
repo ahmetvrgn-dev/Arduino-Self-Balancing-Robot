@@ -4,6 +4,12 @@
 
 An experimental two-wheeled self-balancing robot built with an **Arduino Uno**, **MPU6050 inertial sensor**, **L298N motor driver**, and low-cost geared DC motors. The project explores sensor fusion, proportional-derivative (PD) control, motor calibration, and the effect of mechanical weight distribution on balance.
 
+## Robot Demonstration
+
+Watch the experimental self-balancing robot in action.
+
+[▶ Watch the Self-Balancing Robot Demo](videos/self-balancing-robot-demo.mp4)
+
 ## Project status
 
 **Experimental prototype, not a finished commercial product.** During hands-on testing, the robot achieved short periods of unsupported balance and recovered from some small pushes. Stronger disturbances, forward drift, and long-term position holding remained unresolved. The controller in this repository was reconstructed from those experiments and modified for readability and basic fault handling. **This packaged revision has not yet been compiled in Arduino IDE or verified on the physical robot.** These results should not be interpreted as proof of robust, continuous autonomous balancing.
