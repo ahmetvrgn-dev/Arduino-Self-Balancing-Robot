@@ -1,4 +1,6 @@
-# Seffaf Canavar | Two-Wheeled Self-Balancing Robot
+# Arduino-Based Two-Wheeled Self-Balancing Robot
+
+![Self-Balancing Robot - Front View](images/robot-front.jpg)
 
 An experimental two-wheeled self-balancing robot built with an **Arduino Uno**, **MPU6050 inertial sensor**, **L298N motor driver**, and low-cost geared DC motors. The project explores sensor fusion, proportional-derivative (PD) control, motor calibration, and the effect of mechanical weight distribution on balance.
 
@@ -15,6 +17,24 @@ An experimental two-wheeled self-balancing robot built with an **Arduino Uno**, 
 - Two 18650 Li-ion cells in series (2S) for motor power, requiring suitable pack protection and charging arrangements
 - Separate regulated/controller power supply used in early prototypes
 - Wiring, mounting materials, and basic prototyping components
+
+## Prototype Design
+
+The following images show the physical construction,
+electronic components, and mechanical layout of the
+two-wheeled self-balancing robot.
+
+### Side View
+
+![Robot Side View](images/robot-side.jpg)
+
+### Power and Weight Distribution
+
+![Robot Power Layout](images/robot-power-layout.jpg)
+
+### Arduino and MPU6050 Integration
+
+![Arduino MPU6050 Integration](images/mpu6050-arduino-closeup.jpg)
 
 ## Wiring
 
